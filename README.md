@@ -1,4 +1,4 @@
-**SIMPLIFIED TESTS**
+![simple-test](.github/social-preview.png)
 
 
 This is my first project. I was giving mock tests and considered making it (procatination) and it seems to work really well.
